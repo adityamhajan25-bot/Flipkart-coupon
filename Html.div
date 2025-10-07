@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Live Deals for Coders: Laptops, Books & Gadgets</title>
+    <style>
+        /* --- Basic CSS Styling for Flipkart Branding & Readability --- */
+        body { font-family: 'Lato', sans-serif; background-color: #f0f2f5; color: #333; margin: 0; padding: 0; }
+        .container { max-width: 900px; margin: 20px auto; padding: 20px; background-color: #ffffff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-radius: 8px; }
+        .disclosure { background-color: #fce4ec; border: 1px solid #f8bbd0; padding: 10px; text-align: center; color: #ad1457; margin-bottom: 30px; border-radius: 5px; font-weight: bold; }
+        h1 { color: #2874f0; text-align: center; margin-bottom: 5px; }
+        .deal-intro { text-align: center; margin-bottom: 40px; font-size: 1.1em; }
+        
+        /* Product Deal Card */
+        .deal-card {
+            display: flex;
+            align-items: center;
+            border: 2px solid #e0e0e0;
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 12px;
+            background-color: #fff;
+            position: relative;
+        }
+        .deal-card:hover { border-color: #ff9900; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); }
+        .deal-image { flex: 0 0 150px; margin-right: 20px; text-align: center; }
+        .deal-image img { max-width: 100%; height: auto; border-radius: 4px; }
+        .deal-details { flex-grow: 1; }
+        .deal-details h2 { margin-top: 0; color: #333; font-size: 1.5em; }
+        
+        /* Pricing and Discount Highlight */
+        .price-box { font-size: 1.2em; margin: 10px 0; }
+        .original-price { color: #888; text-decoration: line-through; margin-right: 10px; }
+        .deal-price { color: #388e3c; font-weight: bold; font-size: 1.4em; }
+        .discount-badge { 
+            background-color: #f9435b; /* Flipkart-like red */
+            color: white; 
+            padding: 5px 10px; 
+            border-radius: 4px; 
+            font-weight: bold; 
+            font-size: 0.9em;
+            margin-left: 10px;
+        }
+        
+        /* Call to Action Button */
+        .cta-button {
+            display: inline-block;
+            background-color: #2874f0; /* Flipkart's blue */
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-top: 15px;
+            transition: background-color 0.2s;
+        }
+        .cta-button:hover { background-color: #1a5bbd; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="disclosure">
+        <p>This page features limited-time discounts and live price drops from Flipkart. We earn a small commission on qualifying purchases.</p>
+    </div>
+
+    <h1>Daily Price Drops for Coders 🚀</h1>
+    <p class="deal-intro">
+        Curated deals on programming books, SSDs, external monitors, and development hardware. **Deals often expire at midnight!**
+    </p>
+
+    <div class="deal-card">
+        <a href="[YOUR_FLIPKART_AFFILIATE_LINK_LAPTOP]" target="_blank" rel="nofollow noopener" class="deal-image">
+            <img src="[LAPTOP_IMAGE_URL]" alt="Gaming Laptop for Coding">
+        </a>
+        <div class="deal-details">
+            <h2>Gaming Laptop (16GB RAM) - Ideal for Development</h2>
+            <p>High refresh rate screen, 16GB RAM, and dedicated GPU—perfect for game development or intensive data science work.</p>
+            <div class="price-box">
+                <span class="original-price">₹ 95,990</span>
+                <span class="deal-price">₹ 79,990</span>
+                <span class="discount-badge">SAVE 16%</span>
+            </div>
+            <p style="color: #f9435b; font-weight: bold; font-size: 0.9em;">🔥 LIVE DEAL: Price valid for next 8 hours!</p>
+            <a href="[YOUR_FLIPKART_AFFILIATE_LINK_LAPTOP]" target="_blank" rel="nofollow noopener" class="cta-button">
+                View Price Drop on Flipkart
+            </a>
+        </div>
+    </div>
+
+    <div class="deal-card">
+        <a href="[YOUR_FLIPKART_AFFILIATE_LINK_BOOK]" target="_blank" rel="nofollow noopener" class="deal-image">
+            <img src="[BOOK_IMAGE_URL]" alt="Python Programming Book">
+        </a>
+        <div class="deal-details">
+            <h2>Best-Selling Python Programming Book</h2>
+            <p>Start learning Python with this comprehensive guide. A must-have for any student or beginner developer.</p>
+            <div class="price-box">
+                <span class="original-price">₹ 599</span>
+                <span class="deal-price">₹ 349</span>
+                <span class="discount-badge">42% OFF</span>
+            </div>
+            <p style="color: #388e3c; font-weight: bold; font-size: 0.9em;">✔️ Flat Price Reduction - Great Deal!</p>
+            <a href="[YOUR_FLIPKART_AFFILIATE_LINK_BOOK]" target="_blank" rel="nofollow noopener" class="cta-button">
+                Buy on Flipkart Now
+            </a>
+        </div>
+    </div>
+
+    <div class="deal-card">
+        <a href="[YOUR_FLIPKART_AFFILIATE_LINK_SSD]" target="_blank" rel="nofollow noopener" class="deal-image">
+            <img src="[SSD_IMAGE_URL]" alt="External SSD">
+        </a>
+        <div class="deal-details">
+            <h2>1TB Portable SSD - For Project Backups & VMs</h2>
+            <p>Essential external storage for managing multiple development environments or safely backing up critical code.</p>
+            <div class="price-box">
+                <span class="original-price">₹ 7,500</span>
+                <span class="deal-price">₹ 4,999</span>
+                <span class="discount-badge">LOWEST PRICE TODAY</span>
+            </div>
+            <p style="color: #2874f0; font-weight: bold; font-size: 0.9em;">📦 Check Delivery Time in Your City</p>
+            <a href="[YOUR_FLIPKART_AFFILIATE_LINK_SSD]" target="_blank" rel="nofollow noopener" class="cta-button">
+                Grab Deal on Flipkart
+            </a>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; padding: 20px; background-color: #e3f2fd; border-radius: 8px;">
+        <h3>Don't Miss Out!</h3>
+        <p>Flipkart deals change hourly. If you see a product you need, click the button to lock in the savings before the price updates!</p>
+        <a href="[YOUR_FLIPKART_AFFILIATE_HOMEPAGE_LINK]" target="_blank" rel="nofollow noopener" class="cta-button" style="background-color: #ff9900;">
+            Browse All Flipkart Electronics
+        </a>
+    </div>
+    
+</div>
+
+</body>
+</html>
